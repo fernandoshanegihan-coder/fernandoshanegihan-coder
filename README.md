@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi there 👋
 
-<!--
-**fernandoshanegihan-coder/fernandoshanegihan-coder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **@fernandoshanegihan-coder**, a developer learning GitHub and building projects one step at a time.
 
-Here are some ideas to get you started:
+## 🚀 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Learning software development and GitHub workflows
+- 💻 Exploring new tools and technologies
+- 🤝 Open to learning, collaboration, and meaningful projects
+
+## 🛠️ Skills & Tools
+
+- Git and GitHub
+- Markdown
+- Software development fundamentals
+
+## 📌 Featured Work
+
+Check out my repositories below to see what I'm building and learning.
+
+## 📫 Connect
+
+Explore my profile and repositories to follow my progress.
+
+---
+
+⭐️ Thanks for visiting my profile!
